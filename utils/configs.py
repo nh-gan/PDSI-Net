@@ -207,6 +207,17 @@ parser.add_argument('--hyper_warmup_epochs', type=int, default=20,
                     help='Epochs using only the original ASTGI graph branch.')
 parser.add_argument('--rastgi_debug', type=int, choices=[0, 1], default=0,
                     help='Print RASTGI-HG graph and gate diagnostics every 10 epochs.')
+# --- APN (official, copied from decisionintelligence/APN) ---
+parser.add_argument('--apn_te_dim', type=int, default=32,
+                    help='Dimension of the learnable time embedding (te_dim) in APN.')
+parser.add_argument('--apn_npatch', type=int, default=16,
+                    help='Number of patches (P) to create from the time series in APN.')
+parser.add_argument('--apn_patch_size', type=float, default=16.0,
+                    help='Base size (S) of each patch in APN. This determines the initial temporal width.')
+parser.add_argument('--apn_nlayer', type=int, default=2,
+                    help='Number of layers in the core APN model.')
+parser.add_argument('--apn_attn_heads', type=int, default=8,
+                    help='Number of attention heads for cross-variable aggregation in APN.')
 configs = ExpConfigs(**vars(parser.parse_args())) # enable type hints
 
 # .yaml reference file maintainance

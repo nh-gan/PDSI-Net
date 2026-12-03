@@ -173,6 +173,11 @@ class ExpConfigs:
     hyper_temperature: float
     hyper_warmup_epochs: int
     rastgi_debug: int
+    apn_te_dim: int
+    apn_npatch: int
+    apn_patch_size: float
+    apn_nlayer: int
+    apn_attn_heads: int
     # Used to be compatible with ipython. Never used
     f: int = 1
 
