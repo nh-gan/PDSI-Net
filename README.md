@@ -18,8 +18,7 @@ This repository includes the proposed method and five representative IMTS foreca
 - **tPatchGNN**
 - **Hi-Patch**
 - **ASTGI**
-- **APN** (official implementation, AAAI 2026)
-- **Ada-MSHyper**
+- **APN** 
 
 ## 📦 Getting Started
 
@@ -73,12 +72,9 @@ bash scripts/tPatchGNN/P12.sh 0
 bash scripts/Hi_Patch/P12.sh 0
 bash scripts/ASTGI/P12.sh 0
 bash scripts/APN/P12.sh 0
-bash scripts/Ada_MSHyper/P12.sh 0
 ```
 
 Each model directory provides scripts for **PhysioNet (`P12`)**, **USHCN**, **MIMIC-III**, and **Human Activity**.
-
-> **Update.** `models/APN.py` and `scripts/APN/` are now the official APN implementation (https://github.com/decisionintelligence/APN) with the hyperparameters of its official scripts. An earlier version of this repository mistakenly shipped an Ada-MSHyper implementation under the name APN; it is now provided as `models/Ada_MSHyper.py` and `scripts/Ada_MSHyper/`.
 
 ## 📁 Repository Contents
 
