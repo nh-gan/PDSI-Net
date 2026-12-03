@@ -12,7 +12,7 @@ PDSI-Net preserves raw discrete observations within local temporal patches, lear
 
 ## 🧠 Available Models
 
-This repository includes the proposed method and five representative IMTS forecasting baselines:
+This repository includes the proposed method and four representative IMTS forecasting baselines:
 
 - **PDSI-Net**
 - **tPatchGNN**
